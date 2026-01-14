@@ -1,0 +1,13 @@
+{
+  "name": "shopping-chatbot",
+  "version": "1.0.0",
+  "description": "AI-powered shopping chatbot with React and Django",
+  "scripts": {
+    "dev": "concurrently \"cd backend && python manage.py runserver\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && python manage.py runserver"
+  },
+  "keywords": ["chatbot", "ai", "shopping", "react", "django", "gemini"],
+  "author": "Your Name",
+  "license": "MIT"
+}
